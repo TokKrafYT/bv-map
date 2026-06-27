@@ -1,0 +1,17 @@
+Copyright (c) 2026 TokKraftcorp — Black Valley. All Rights Reserved.
+
+This map file (ezchfh.map), together with the original terrain, layout, and
+custom content created by the author, is proprietary and protected by
+copyright. It may NOT be copied, extracted, decompiled, redistributed, resold,
+re-hosted, mirrored, or reused — in whole or in part — without the prior
+written permission of the author.
+
+This map additionally contains third-party monuments licensed from their
+respective creators. Those assets remain the property of their creators and
+are used here under license for this server only; they may not be extracted or
+redistributed.
+
+No license, express or implied, is granted to any party, except the limited
+right to play on the official Black Valley server.
+
+For permission requests or inquiries, contact: nickitushk4astanin@yandex.ru
