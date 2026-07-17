@@ -1,6 +1,6 @@
 Copyright (c) 2026 TokKraftcorp — Black Valley. All Rights Reserved.
 
-This map file (ezchfh.map), together with the original terrain, layout, and
+This map file (BVTC.map), together with the original terrain, layout, and
 custom content created by the author, is proprietary and protected by
 copyright. It may NOT be copied, extracted, decompiled, redistributed, resold,
 re-hosted, mirrored, or reused — in whole or in part — without the prior
